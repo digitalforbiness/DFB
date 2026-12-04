@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<!-- DFB:gtm -->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MXRXD374');</script>
+<!-- End Google Tag Manager -->
+<!-- /DFB:gtm -->
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&family=Inter:wght@400;600&family=JetBrains+Mono:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e1e3e4",
+                    "on-primary-fixed-variant": "#36485c",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-surface": "#191c1d",
+                    "secondary": "#41636d",
+                    "on-tertiary-fixed-variant": "#524700",
+                    "tertiary-fixed": "#fde359",
+                    "slate-gray": "#4A5568",
+                    "on-secondary": "#ffffff",
+                    "deep-navy": "#061A2C",
+                    "inverse-primary": "#b6c8e0",
+                    "surface-container": "#eceeef",
+                    "secondary-fixed": "#c4e9f4",
+                    "primary-container": "#091d2f",
+                    "primary-fixed": "#d1e4fd",
+                    "golden-accent": "#E8CF47",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#c2ab23",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c4c6cd",
+                    "on-primary-container": "#73859c",
+                    "surface-tint": "#4e6075",
+                    "inverse-on-surface": "#eff1f2",
+                    "background": "#f8fafb",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f8fafb",
+                    "on-surface-variant": "#43474c",
+                    "surface-container-highest": "#e1e3e4",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#f8fafb",
+                    "secondary-container": "#c4e9f4",
+                    "ink-black": "#02080D",
+                    "tertiary": "#6d5e00",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadb",
+                    "tertiary-fixed-dim": "#dfc73f",
+                    "on-secondary-fixed": "#001f26",
+                    "inverse-surface": "#2e3132",
+                    "on-background": "#191c1d",
+                    "on-tertiary-fixed": "#211b00",
+                    "on-secondary-fixed-variant": "#294c55",
+                    "primary-fixed-dim": "#b6c8e0",
+                    "secondary-fixed-dim": "#a8ccd7",
+                    "on-tertiary-container": "#493f00",
+                    "arctic-blue": "#ACD0DB",
+                    "on-primary-fixed": "#091d2f",
+                    "primary": "#000000",
+                    "outline": "#74777d",
+                    "surface-container-low": "#f2f4f5",
+                    "on-secondary-container": "#476a73",
+                    "surface-container-high": "#e6e8e9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px",
+                    "container-max-width": "1280px",
+                    "base": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "headline-xl": ["Hanken Grotesk"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "headline-xl-mobile": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafb; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .map-gradient-overlay {
+            background: linear-gradient(to bottom, rgba(6, 26, 44, 0.4), rgba(6, 26, 44, 0.8));
+        }
+        .form-focus-glow:focus-within {
+            box-shadow: 0 0 0 2px rgba(6, 26, 44, 0.1);
+        }
+    </style>
+
+<!-- SEO DFB : métadonnées propres à cette page -->
+<title>Contact DFB | Parlons de votre projet technologique</title>
+<meta name="description" content="Contactez DFB pour vos projets d’applications métier, Power Platform, automatisation, data et intelligence artificielle. Échangeons sur vos besoins et vos priorités."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://dfb.digital/contact.html"/>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="DFB — Digital for Business"/>
+<meta property="og:title" content="Contact DFB | Parlons de votre projet technologique"/>
+<meta property="og:description" content="Contactez DFB pour vos projets d’applications métier, Power Platform, automatisation, data et intelligence artificielle. Échangeons sur vos besoins et vos priorités."/>
+<meta property="og:url" content="https://dfb.digital/contact.html"/>
+<meta property="og:image" content="https://dfb.digital/images/seo-contact.png"/>
+<meta property="og:image:secure_url" content="https://dfb.digital/images/seo-contact.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Contactez DFB pour votre projet technologique — DFB"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Contact DFB | Parlons de votre projet technologique"/>
+<meta name="twitter:description" content="Contactez DFB pour vos projets d’applications métier, Power Platform, automatisation, data et intelligence artificielle. Échangeons sur vos besoins et vos priorités."/>
+<meta name="twitter:image" content="https://dfb.digital/images/seo-contact.png"/>
+<meta name="twitter:image:alt" content="Contactez DFB pour votre projet technologique — DFB"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://dfb.digital/#organization","name":"DFB — Digital for Business","alternateName":"DFB","url":"https://dfb.digital/","logo":{"@type":"ImageObject","url":"https://dfb.digital/images/dfb-logo.png"},"description":"Conception, intégration et maintenance de solutions technologiques : applications métier, Power Platform, automatisation, data et intelligence artificielle."},{"@type":"WebSite","@id":"https://dfb.digital/#website","url":"https://dfb.digital/","name":"DFB — Digital for Business","inLanguage":"fr-FR","publisher":{"@id":"https://dfb.digital/#organization"}},{"@type":"BreadcrumbList","@id":"https://dfb.digital/contact.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://dfb.digital/"},{"@type":"ListItem","position":2,"name":"Contactez DFB pour votre projet technologique","item":"https://dfb.digital/contact.html"}]},{"@type":"ContactPage","@id":"https://dfb.digital/contact.html#webpage","url":"https://dfb.digital/contact.html","name":"Contact DFB | Parlons de votre projet technologique","description":"Contactez DFB pour vos projets d’applications métier, Power Platform, automatisation, data et intelligence artificielle. Échangeons sur vos besoins et vos priorités.","inLanguage":"fr-FR","isPartOf":{"@id":"https://dfb.digital/#website"},"publisher":{"@id":"https://dfb.digital/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://dfb.digital/images/seo-contact.png","width":1200,"height":630},"breadcrumb":{"@id":"https://dfb.digital/contact.html#breadcrumb"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<style id="dfb-navigation-contrast">#main-nav>div>nav>a,#main-nav>div>nav>div>a,#main-nav #burger{color:#061A2C}#main-nav>div>nav>a:hover,#main-nav>div>nav>div>a:hover{color:#41636d}#main-nav>div>nav>div>div a{color:rgba(255,255,255,.85)}#main-nav a:focus-visible{outline:2px solid #E8CF47;outline-offset:3px}</style><style id="dfb-mobile-readability">@media(max-width:767px){main:not(.pp):not(.ia-page) h1{font-size:36px!important;line-height:1.15!important;overflow-wrap:break-word}main:not(.pp):not(.ia-page) h2{overflow-wrap:break-word}#mobile-menu{max-height:calc(100dvh - 72px);overflow-y:auto}}</style>
+<!-- DFB:css --><link rel="stylesheet" href="assets/dfb.css"/><!-- /DFB:css --></head>
+<body class="text-on-surface antialiased">
+<!-- DFB:gtm-noscript -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MXRXD374" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- /DFB:gtm-noscript -->
+<!-- TopNavBar DFB -->
+<header id="main-nav" class="fixed top-0 w-full z-50 transition-all duration-300 bg-white shadow-sm">
+<div class="flex justify-between items-center px-5 md:px-20 py-4 max-w-[1280px] mx-auto">
+  <a href="index.html" class="flex items-center gap-3 shrink-0">
+    <span class="font-bold text-[#061A2C] text-xl tracking-tight" style="font-family:'Hanken Grotesk',sans-serif">DFB</span>
+    <span class="hidden md:block text-xs text-gray-400 font-mono tracking-widest uppercase">Digital For Business</span>
+  </a>
+  <nav class="hidden md:flex items-center gap-1">
+    <div class="relative group">
+      <a href="services.html" class="flex items-center gap-1 px-4 py-2 text-white/70 hover:text-[#E8CF47] text-sm font-medium transition-colors">
+        Services
+        <svg class="w-3 h-3 opacity-50 group-hover:opacity-100 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+      </a>
+      <div class="absolute top-full left-0 w-56 bg-[#061A2C] border border-white/10 shadow-2xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 translate-y-2 group-hover:translate-y-0 z-50">
+        <a href="services.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">hub</span> Nos Services</a>
+        <a href="dev-applications.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">app_registration</span> Développement d'Apps</a>
+<a href="creation-sites-ecommerce-institutionnels.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">web</span> Sites e-commerce &amp; institutionnels</a><a href="power-platform.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]" aria-hidden="true">account_tree</span> Power Platform</a>
+        <a href="expertise-video.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">videocam</span> Expertise Vidéo</a>
+      </div>
+    </div>
+    <div class="relative group">
+      <a href="references.html" class="flex items-center gap-1 px-4 py-2 text-white/70 hover:text-[#E8CF47] text-sm font-medium transition-colors">
+        Références
+        <svg class="w-3 h-3 opacity-50 group-hover:opacity-100 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+      </a>
+      <div class="absolute top-full left-0 w-56 bg-[#061A2C] border border-white/10 shadow-2xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 translate-y-2 group-hover:translate-y-0 z-50">
+        <a href="references.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">cases</span> Nos Références</a><a href="portfolio.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">web</span> Portfolio &amp; réalisations</a>
+        <a href="temoignages.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">format_quote</span> Témoignages</a>
+        <a href="cas-etraelec.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">bolt</span> Étude de cas Etraelec</a>
+      </div>
+    </div>
+    <div class="relative group">
+      <a href="equipe-davney.html" class="flex items-center gap-1 px-4 py-2 text-white/70 hover:text-[#E8CF47] text-sm font-medium transition-colors">
+        À Propos
+        <svg class="w-3 h-3 opacity-50 group-hover:opacity-100 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+      </a>
+      <div class="absolute top-full left-0 w-56 bg-[#061A2C] border border-white/10 shadow-2xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 translate-y-2 group-hover:translate-y-0 z-50">
+        <a href="equipe-davney.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">person</span> Notre Fondateur</a>
+        <a href="partenaires.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">handshake</span> Nos Partenaires</a>
+        <a href="devenir-partenaire.html" class="flex items-center gap-3 px-5 py-3 text-sm text-white/70 hover:text-[#E8CF47] hover:bg-white/5 transition-colors"><span class="material-symbols-outlined text-base text-[#E8CF47]">add_circle</span> Devenir Partenaire</a>
+      </div>
+    </div>
+    <a href="jobs.html" class="px-4 py-2 text-white/70 hover:text-[#E8CF47] text-sm font-medium transition-colors">Jobs</a>
+    <a href="index.html#articles" class="px-4 py-2 text-white/70 hover:text-[#E8CF47] text-sm font-medium transition-colors">Articles</a>
+    <a href="contact.html" class="px-4 py-2 text-white/70 hover:text-[#E8CF47] text-sm font-medium transition-colors">Contact</a>
+  </nav>
+  <div class="flex items-center gap-3">
+    <a href="contact.html" class="hidden md:inline-block bg-[#061A2C] text-white px-5 py-2 text-sm font-bold hover:bg-[#E8CF47] hover:text-[#061A2C] transition-all duration-200">Get in Touch</a>
+    <button id="burger" class="md:hidden text-white p-1" onclick="toggleMenu()">
+      <span class="material-symbols-outlined text-3xl" id="burger-icon">menu</span>
+    </button>
+  </div>
+</div>
+<div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-5 py-4">
+  <div class="flex flex-col gap-1">
+    <p class="text-[#E8CF47] text-xs font-mono uppercase tracking-widest mb-1 mt-2">Services</p>
+    <a href="services.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Nos Services</a>
+    <a href="dev-applications.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Développement d'Apps</a>
+<a href="creation-sites-ecommerce-institutionnels.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Sites e-commerce &amp; institutionnels</a><a href="power-platform.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Power Platform</a>
+    <a href="expertise-video.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Expertise Vidéo</a>
+    <p class="text-[#E8CF47] text-xs font-mono uppercase tracking-widest mb-1 mt-3">Références</p>
+    <a href="references.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Nos Références</a><a href="portfolio.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Portfolio &amp; réalisations</a>
+    <a href="temoignages.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Témoignages</a>
+    <a href="cas-etraelec.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Étude de cas Etraelec</a>
+    <p class="text-[#E8CF47] text-xs font-mono uppercase tracking-widest mb-1 mt-3">À Propos</p>
+    <a href="equipe-davney.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Notre Fondateur</a>
+    <a href="partenaires.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Nos Partenaires</a>
+    <a href="devenir-partenaire.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm transition-colors">→ Devenir Partenaire</a>
+    <div class="h-px bg-white/10 my-3"></div>
+    <a href="jobs.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm font-medium transition-colors">Jobs</a>
+    <a href="index.html#articles" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm font-medium transition-colors">Articles</a>
+    <a href="contact.html" class="text-gray-600 hover:text-[#061A2C] py-2 text-sm font-medium transition-colors">Contact</a>
+    <a href="contact.html" class="mt-4 block bg-[#E8CF47] text-[#061A2C] px-5 py-3 text-sm font-bold text-center">Get in Touch</a>
+  </div>
+</div>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter">
+<div class="max-w-3xl">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest block mb-4 uppercase">Contactez l'Expertise</span>
+<h1 class="font-display-lg text-headline-xl-mobile md:text-display-lg text-deep-navy leading-tight">Parlons de votre <span class="text-secondary italic">projet technologique</span>.</h1>
+</div>
+<div class="hidden lg:block pb-4">
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-sm">Un projet d’application métier, d’automatisation, de Power Platform, de data ou d’intelligence artificielle ? Échangeons sur vos usages, vos outils existants et les priorités de votre organisation.</p>
+</div>
+</div>
+</section>
+<!-- Main Grid -->
+<section class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Information Column -->
+<div class="lg:col-span-4 flex flex-col gap-12">
+<div class="space-y-8">
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-navy mb-6">Siège Social</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                                61 Boulevard Haussmann<br/>
+                                75008 Paris, France
+                            </p>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-navy mb-6">Canaux Directs</h3>
+<div class="space-y-4">
+<a class="flex items-center gap-3 font-body-md text-body-md text-on-surface hover:text-secondary transition-colors" href="mailto:contact@dfb.digital">
+<span class="material-symbols-outlined text-secondary">mail</span>
+                                    contact@dfb.digital
+                                </a>
+<a class="flex items-center gap-3 font-body-md text-body-md text-on-surface hover:text-secondary transition-colors" href="tel:+33635330669">
+<span class="material-symbols-outlined text-secondary">call</span>
+                                    +33 (0)6 35 33 06 69
+                                </a>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-navy mb-6">Suivez-nous</h3>
+<div class="flex gap-4">
+<a class="w-12 h-12 flex items-center justify-center bg-surface-container-low text-deep-navy hover:bg-deep-navy hover:text-white transition-all" href="https://www.instagram.com/dfb.digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+<a class="w-12 h-12 flex items-center justify-center bg-surface-container-low text-deep-navy hover:bg-deep-navy hover:text-white transition-all" href="https://www.facebook.com/profile.php?id=61555372443088" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.9 3.78-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94z"/></svg></a>
+<a class="w-12 h-12 flex items-center justify-center bg-surface-container-low text-deep-navy hover:bg-deep-navy hover:text-white transition-all" href="https://www.linkedin.com/company/dfb-digital/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+</div>
+</div>
+</div>
+<!-- Trust Pillars -->
+<div class="mt-auto bg-primary-container p-8 space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-golden-accent">verified_user</span>
+<div>
+<p class="font-label-caps text-label-caps text-white mb-1">CONFIDENTIALITÉ</p>
+<p class="text-surface-variant text-sm">Garantie stricte de vos données stratégiques.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-golden-accent">bolt</span>
+<div>
+<p class="font-label-caps text-label-caps text-white mb-1">RÉACTIVITÉ</p>
+<p class="text-surface-variant text-sm">Premier retour stratégique sous 24h ouvrées.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Form Column -->
+<div class="lg:col-span-8">
+<div class="bg-white p-8 md:p-12 shadow-sm">
+<form class="space-y-8" data-dfb-form="contact" data-subject="Contact site DFB — {Nom complet}" data-theme="light">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="c-nom">Nom Complet</label>
+<input id="c-nom" name="Nom complet" autocomplete="name" class="w-full border-0 border-b border-outline-variant bg-transparent py-3 focus:ring-0 focus:border-deep-navy transition-all font-body-md text-body-md" placeholder="Jean Dupont" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="c-email">Email Professionnel</label>
+<input id="c-email" name="Email professionnel" autocomplete="email" class="w-full border-0 border-b border-outline-variant bg-transparent py-3 focus:ring-0 focus:border-deep-navy transition-all font-body-md text-body-md" placeholder="jean@entreprise.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="c-entreprise">Entreprise</label>
+<input id="c-entreprise" name="Entreprise" autocomplete="organization" class="w-full border-0 border-b border-outline-variant bg-transparent py-3 focus:ring-0 focus:border-deep-navy transition-all font-body-md text-body-md" placeholder="Structure S.A." type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="c-service">Service Souhaité</label>
+<select id="c-service" name="Service souhaité" class="w-full border-0 border-b border-outline-variant bg-transparent py-3 focus:ring-0 focus:border-deep-navy transition-all font-body-md text-body-md appearance-none">
+<option>Conseil en Stratégie</option>
+<option>Sites e-commerce &amp; institutionnels</option>
+<option>Activation Marketing</option>
+<option>Power Platform</option>
+<option>Data Marketing</option>
+<option>Social Selling</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="c-projet">Votre Projet</label>
+<textarea id="c-projet" name="Votre projet" class="w-full border-0 border-b border-outline-variant bg-transparent py-3 focus:ring-0 focus:border-deep-navy transition-all font-body-md text-body-md resize-none" placeholder="Décrivez brièvement vos enjeux..." required="" rows="5"></textarea>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pt-4">
+<p class="text-xs text-on-surface-variant max-w-md italic">
+                                    En soumettant ce formulaire, vous acceptez notre politique de confidentialité. Vos données sont traitées exclusivement pour répondre à votre demande.
+                                </p>
+<button class="group flex items-center justify-center gap-4 bg-deep-navy text-white px-10 py-5 font-label-caps text-label-caps transition-all hover:gap-6 active:scale-95" type="submit">
+                                    ENVOYER LE MESSAGE
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Stylized Map Section -->
+<section class="w-full h-[500px] relative overflow-hidden group">
+<div class="absolute inset-0 z-10 map-gradient-overlay pointer-events-none"></div>
+<div class="absolute inset-0 z-20 flex items-center justify-center pointer-events-none">
+<div class="bg-white/10 backdrop-blur-md p-8 border border-white/20 text-center max-w-sm">
+<h4 class="font-headline-md text-headline-md text-white mb-2">Visitez nos bureaux</h4>
+<p class="text-arctic-blue font-body-md text-body-md mb-6">Au cœur du quartier Haussmann, Paris 8ème.</p>
+<a class="pointer-events-auto inline-block border border-white text-white px-6 py-2 font-label-caps text-label-caps hover:bg-white hover:text-deep-navy transition-all" href="https://maps.google.com/?q=61+Boulevard+Haussmann+75008+Paris" target="_blank">VOIR SUR MAPS</a>
+</div>
+</div>
+<!-- Mock map image with deep blue styling -->
+<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-105" data-alt="A sophisticated architectural and map hybrid visualization showing the 8th arrondissement of Paris in a deep navy and arctic blue technical blueprint style. The lighting is nocturnal with subtle cyan glow paths representing digital infrastructure connecting the buildings. The overall aesthetic is professional, data-centric, and high-end corporate." style="background-image: url('images/illustration-ecosysteme-dfb.png')"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer id="dfb-footer" class="text-white bg-ink-black py-20 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max-width mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start gap-gutter mb-20">
+<div class="max-w-xs">
+<img alt="DFB — Digital For Business" class="mb-8 h-20 w-20 rounded-full" src="images/dfb-logo.png" width="80" height="80" decoding="async" loading="lazy"/>
+<p class="text-surface-variant/50 font-body-md">
+                        Digital For Business (DFB) • Strategic digital mastery for modern enterprises.
+                    </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div>
+<h6 class="text-white font-bold mb-6">Liens</h6>
+<ul class="space-y-3 text-surface-variant/60">
+<li><a class="hover:text-golden-accent transition-colors" href="services.html">Services</a></li>
+<li><a class="hover:text-golden-accent transition-colors" href="index.html#articles">Insights</a></li>
+<li><a class="hover:text-golden-accent transition-colors" href="jobs.html">Careers</a></li>
+<li><a class="hover:text-golden-accent transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-white font-bold mb-6">Légal</h6>
+<ul class="space-y-3 text-surface-variant/60">
+<li><a class="hover:text-golden-accent transition-colors" href="protection-donnees.html">Privacy Policy</a></li>
+<li><a class="hover:text-golden-accent transition-colors" href="cgu.html">Terms of Service</a></li>
+<li><a class="hover:text-golden-accent transition-colors" href="mentions-legales.html">Mentions Légales</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-white font-bold mb-6">Suivez-nous</h6>
+<div class="flex gap-4"><a href="https://www.instagram.com/dfb.digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="flex h-10 w-10 items-center justify-center border border-white/10 text-white/70 transition-all hover:border-golden-accent hover:bg-golden-accent hover:text-deep-navy"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61555372443088" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="flex h-10 w-10 items-center justify-center border border-white/10 text-white/70 transition-all hover:border-golden-accent hover:bg-golden-accent hover:text-deep-navy"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.9 3.78-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94z"/></svg></a><a href="https://www.linkedin.com/company/dfb-digital/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="flex h-10 w-10 items-center justify-center border border-white/10 text-white/70 transition-all hover:border-golden-accent hover:bg-golden-accent hover:text-deep-navy"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></div>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-surface-variant/40 text-sm">© 2026 Digital For Business (DFB). All rights reserved. Strategic digital mastery.</p>
+<div class="flex flex-wrap gap-2 text-[10px] text-surface-variant/20 tracking-[0.2em] font-label-caps uppercase">
+                    #dfb #design #web #development #digitalpr #ai #ux #strategy
+                </div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll header interaction
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-4', 'shadow-sm', 'bg-white/95', 'backdrop-blur-md');
+                header.classList.remove('py-6', 'bg-surface');
+            } else {
+                header.classList.remove('py-4', 'shadow-sm', 'bg-white/95', 'backdrop-blur-md');
+                header.classList.add('py-6', 'bg-surface');
+            }
+        });
+    </script>
+<script>
+function toggleMenu(){var m=document.getElementById("mobile-menu"),i=document.getElementById("burger-icon");m.classList.toggle("hidden");i.textContent=m.classList.contains("hidden")?"menu":"close";}
+window.addEventListener("scroll",function(){var n=document.getElementById("main-nav");if(!n)return;if(window.scrollY>60){n.classList.add("py-2");n.classList.remove("py-4");}else{n.classList.remove("py-2");n.classList.add("py-4");}});
+</script>
+
+<!-- DFB:js --><script src="assets/dfb.js" defer></script><!-- /DFB:js --></body></html>
