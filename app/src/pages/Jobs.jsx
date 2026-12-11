@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import Reveal from '../components/ui/Reveal'
 import AnimatedText from '../components/ui/AnimatedText'
@@ -29,6 +30,7 @@ const departments = ['Tous les départements', 'Design', 'Marketing', 'Data']
 
 export default function Jobs() {
   const [dept, setDept] = useState('Tous les départements')
+  const navigate = useNavigate()
   const visible = jobs.filter((j) => dept === 'Tous les départements' || j.dept === dept)
   const [subscribed, setSubscribed] = useState(false)
   const [error, setError] = useState('')
@@ -147,6 +149,16 @@ export default function Jobs() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.97 }}
                   transition={{ duration: 0.4, ease: easeApple }}
+                  role="link"
+                  tabIndex={0}
+                  aria-label={`Postuler : ${j.title}`}
+                  onClick={() => navigate('/contact')}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault()
+                      navigate('/contact')
+                    }
+                  }}
                   className="group flex cursor-pointer flex-col items-center justify-between border border-white/10 p-8 transition-all hover:bg-white/5 md:flex-row"
                 >
                   <div className="mb-6 md:mb-0">
@@ -167,9 +179,9 @@ export default function Jobs() {
           </div>
           <div className="mt-16 text-center">
             <p className="mb-6 font-body-md text-white/60">Vous ne trouvez pas le poste idéal ?</p>
-            <button className="border border-golden-accent px-10 py-4 font-label-caps tracking-widest text-golden-accent transition-all hover:bg-golden-accent hover:text-deep-navy">
+            <Link to="/contact" className="inline-block border border-golden-accent px-10 py-4 font-label-caps tracking-widest text-golden-accent transition-all hover:bg-golden-accent hover:text-deep-navy">
               Candidature Spontanée
-            </button>
+            </Link>
           </div>
         </div>
       </section>

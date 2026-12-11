@@ -20,6 +20,29 @@ const recent = [
 
 export default function Article() {
   const [subscribed, setSubscribed] = useState(false)
+  const [copied, setCopied] = useState(false)
+
+  const pageUrl = () => window.location.href.split('#')[0]
+  const copyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(pageUrl())
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      window.prompt('Copiez ce lien :', pageUrl())
+    }
+  }
+  const share = async () => {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, url: pageUrl() })
+      } catch {
+        /* partage annulé */
+      }
+    } else {
+      copyLink()
+    }
+  }
   const [error, setError] = useState('')
 
   async function handleSubscribe(e) {
@@ -132,9 +155,12 @@ export default function Article() {
             <div className="mt-16 flex items-center gap-6 border-t border-surface-variant py-10">
               <span className="font-label-caps text-label-caps text-on-surface-variant">PARTAGER :</span>
               <div className="flex gap-4">
-                <a href="#" className="flex h-10 w-10 items-center justify-center rounded-full bg-deep-navy text-white transition-transform hover:scale-110"><Icon name="share" className="text-[20px]" /></a>
-                <a href="#" className="flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-highest text-deep-navy transition-colors hover:bg-arctic-blue"><Icon name="link" className="text-[20px]" /></a>
+                <button type="button" onClick={share} aria-label="Partager cet article" className="flex h-10 w-10 items-center justify-center rounded-full bg-deep-navy text-white transition-transform hover:scale-110"><Icon name="share" className="text-[20px]" /></button>
+                <button type="button" onClick={copyLink} aria-label="Copier le lien de l'article" className="flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-highest text-deep-navy transition-colors hover:bg-arctic-blue"><Icon name="link" className="text-[20px]" /></button>
               </div>
+              <span role="status" className={`font-label-caps text-label-caps text-secondary transition-opacity ${copied ? 'opacity-100' : 'opacity-0'}`}>
+                Lien copié
+              </span>
             </div>
           </article>
 
