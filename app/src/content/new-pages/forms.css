@@ -1,0 +1,32 @@
+/* Styles des formulaires HTML des nouvelles pages (captcha, statut, confirmation).
+   Autonome : ne dépend ni de Tailwind ni des feuilles propres à chaque page. */
+
+/* Piège anti-robot : invisible pour les humains et les lecteurs d'écran. */
+.dfb-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+
+.dfb-captcha { min-height: 78px; margin: 8px 0; }
+
+.dfb-form-status { margin: 12px 0 0; font-size: 14px; line-height: 1.5; }
+.dfb-form-status:empty { display: none; }
+.dfb-form-error { color: #d93025; }
+form[data-theme="dark"] .dfb-form-error { color: #ff8a80; }
+
+form[data-dfb-form] button[disabled] { opacity: .6; cursor: not-allowed; }
+
+/* Panneau de confirmation après envoi. */
+.dfb-success { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; min-height: 320px; padding: 32px 16px; outline: none; scroll-margin-top: 140px; animation: dfb-pop .45s cubic-bezier(.16,1,.3,1); }
+.dfb-success-icon { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; margin-bottom: 24px; border-radius: 999px; background: #E8CF47; color: #061A2C; font-size: 30px; font-weight: 700; }
+.dfb-success-title { margin: 0 0 8px; font-family: "Hanken Grotesk", Inter, system-ui, sans-serif; font-size: 28px; font-weight: 700; line-height: 1.2; }
+.dfb-success-text { max-width: 26rem; margin: 0; opacity: .75; line-height: 1.6; }
+.dfb-success-again { margin-top: 28px; padding: 0; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 700; color: #41636d; cursor: pointer; }
+.dfb-success-again:hover { text-decoration: underline; }
+.dfb-success--dark { color: #fff; }
+.dfb-success--dark .dfb-success-again { color: #E8CF47; }
+.dfb-success--light { color: #061A2C; }
+
+.dfb-inline-success { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 700; color: inherit; }
+
+@keyframes dfb-pop { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+
+.dfb-success-again:focus-visible { outline: 2px solid #E8CF47; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .dfb-success { animation: none; } }

@@ -1,56 +1,16 @@
-# DFB — dfb.digital
+# DFB
 
-Site vitrine de Digital For Business, en HTML statique, publié sur GitHub Pages
-(domaine `dfb.digital`, fichier `site_dfb/CNAME`).
+Site [dfb.digital](https://dfb.digital) : application React (Vite) dans `app/`, publiée sur GitHub Pages à chaque push sur `main` (`.github/workflows/deploy.yml`).
 
-## Structure
+## Nouvelles pages (portfolio, Power Platform, création de sites, blog)
 
-| Dossier | Contenu |
-| --- | --- |
-| `site_dfb/` | Le site publié tel quel (pages HTML, images, `sitemap.xml`, `robots.txt`, `404.html`). |
-| `site_dfb/assets/dfb.js` | Formulaires (Web3Forms + hCaptcha → contact@dfb.digital) et bandeau cookies. |
-| `site_dfb/assets/dfb.css` | Styles de ces intégrations (captcha, confirmations, bandeau cookies, défilement des références). |
-| `scripts/integrations.py` | Injecte Google Tag Manager (GTM-MXRXD374), `dfb.css` et `dfb.js` dans chaque page. |
-| `scripts/check_seo.py` | Vérifie titres, balises meta/OG, données structurées, sitemap et liens internes. |
-| `scripts/build_portfolio.py` | Régénère le portfolio à partir de `scripts/portfolio-projects.json` (nécessite Pillow). |
-
-## Mise en ligne
-
-Chaque push sur `main` déclenche `.github/workflows/deploy.yml` qui vérifie le site
-puis le publie. Une pull request lance seulement les vérifications.
-
-Avant de pousser :
+Ces pages viennent d'une mise à jour livrée en HTML. Leur contenu est importé dans l'application, où il s'affiche avec le menu et le pied de page du site :
 
 ```bash
-python3 scripts/integrations.py      # (re)pose GTM, formulaires et cookies sur toutes les pages
-python3 scripts/check_seo.py         # doit afficher « 0 errors »
+python3 scripts/import_new_pages.py "<dossier site_dfb de la mise à jour>"
+cd app && npm run build
 ```
 
-Après `scripts/build_portfolio.py`, relancez toujours `scripts/integrations.py` :
-les pages portfolio régénérées perdent sinon le noscript GTM et `dfb.js`.
+Le script écrit `app/src/content/new-pages/` (contenu, styles limités à ces pages, titres et données SEO) et copie les images manquantes dans `app/public/images` sans jamais remplacer une image existante. Les routes sont créées automatiquement (`/portfolio`, `/portfolio-<projet>`, `/power-platform`, `/creation-sites-ecommerce-institutionnels`, `/blog/intelligence-artificielle-entreprise`). Les anciennes adresses en `.html` redirigent vers ces routes.
 
-## Formulaires
-
-Un formulaire est pris en charge par `dfb.js` dès qu'il porte l'attribut `data-dfb-form` :
-
-```html
-<form data-dfb-form="contact" data-subject="Contact site DFB — {Nom complet}" data-theme="light">
-  <input name="Nom complet" required> …
-  <button type="submit">Envoyer</button>
-</form>
-```
-
-- l'attribut `name` de chaque champ sert de libellé dans l'e-mail reçu ;
-- `{Champ}` dans `data-subject` est remplacé par la valeur saisie ;
-- `data-captcha="false"` désactive hCaptcha (utilisé pour les inscriptions newsletter) ;
-- un champ piège anti-robot est ajouté automatiquement.
-
-Formulaires en place : accueil, contact, devenir partenaire, Power Platform,
-sites web (avec captcha) ; newsletter de l'article et alertes emploi (sans captcha).
-
-Les clés Web3Forms et hCaptcha sont publiques et se trouvent en tête de `dfb.js`.
-
-## Revenir à l'ancienne version React
-
-La dernière version React est conservée dans l'historique Git sous le tag
-`react-final-2026-12`.
+Les formulaires de ces pages utilisent `app/src/lib/dfbForms.js` (Web3Forms vers contact@dfb.digital, hCaptcha et anti-spam), comme le reste du site.
